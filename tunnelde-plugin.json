@@ -1,12 +1,12 @@
 {
   "id": "studio-themes",
   "name": "Studio Themes",
-  "version": "1.21.1",
+  "version": "1.22.0",
   "apiVersion": 1,
   "runtime": "theme",
   "author": "TunneldeDev",
   "readme": "README.md",
-  "description": "Cobalt Dusk, Porcelain and a higher-contrast Cobalt variant for the workbench and terminal.",
+  "description": "Twelve dark and light workbench and terminal themes inspired by VS Code, One Dark Pro, Dracula, GitHub, Catppuccin and Tokyo Night.",
   "themes": [
     {
       "id": "cobalt-dusk",
@@ -64,6 +64,177 @@
         "terminalForeground": "#F4F7FF",
         "terminalCursor": "#FFD477"
       }
+    },
+    {
+      "id": "vscode-dark-modern",
+      "name": "Dark Modern",
+      "appearance": "dark",
+      "accent": "#0078d4",
+      "colors": {
+        "background": "#1f1f1f",
+        "activityBar": "#181818",
+        "sidebar": "#181818",
+        "titleBar": "#181818",
+        "tabBar": "#181818",
+        "editor": "#1f1f1f",
+        "panel": "#181818",
+        "statusBar": "#181818",
+        "terminalBackground": "#1f1f1f",
+        "terminalForeground": "#cccccc",
+        "terminalCursor": "#0078d4"
+      }
+    },
+    {
+      "id": "vscode-light-modern",
+      "name": "Light Modern",
+      "appearance": "light",
+      "accent": "#005fb8",
+      "colors": {
+        "background": "#ffffff",
+        "activityBar": "#f8f8f8",
+        "sidebar": "#f8f8f8",
+        "titleBar": "#f8f8f8",
+        "tabBar": "#f8f8f8",
+        "editor": "#ffffff",
+        "panel": "#f8f8f8",
+        "statusBar": "#f8f8f8",
+        "terminalBackground": "#ffffff",
+        "terminalForeground": "#3b3b3b",
+        "terminalCursor": "#005fb8"
+      }
+    },
+    {
+      "id": "one-dark-pro",
+      "name": "One Dark Pro",
+      "appearance": "dark",
+      "accent": "#4d78cc",
+      "colors": {
+        "background": "#282c34",
+        "activityBar": "#282c34",
+        "sidebar": "#21252b",
+        "titleBar": "#282c34",
+        "tabBar": "#21252b",
+        "editor": "#282c34",
+        "panel": "#21252b",
+        "statusBar": "#21252b",
+        "terminalBackground": "#282c34",
+        "terminalForeground": "#abb2bf",
+        "terminalCursor": "#528bff"
+      }
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "appearance": "dark",
+      "accent": "#ff79c6",
+      "colors": {
+        "background": "#282a36",
+        "activityBar": "#343746",
+        "sidebar": "#21222c",
+        "titleBar": "#343746",
+        "tabBar": "#191a21",
+        "editor": "#282a36",
+        "panel": "#282a36",
+        "statusBar": "#191a21",
+        "terminalBackground": "#282a36",
+        "terminalForeground": "#f8f8f2",
+        "terminalCursor": "#ff79c6"
+      }
+    },
+    {
+      "id": "github-dark",
+      "name": "GitHub Dark",
+      "appearance": "dark",
+      "accent": "#0366d6",
+      "colors": {
+        "background": "#24292e",
+        "activityBar": "#24292e",
+        "sidebar": "#1f2428",
+        "titleBar": "#24292e",
+        "tabBar": "#1f2428",
+        "editor": "#24292e",
+        "panel": "#1f2428",
+        "statusBar": "#24292e",
+        "terminalBackground": "#24292e",
+        "terminalForeground": "#d1d5da",
+        "terminalCursor": "#79b8ff"
+      }
+    },
+    {
+      "id": "github-light",
+      "name": "GitHub Light",
+      "appearance": "light",
+      "accent": "#2188ff",
+      "colors": {
+        "background": "#ffffff",
+        "activityBar": "#ffffff",
+        "sidebar": "#f6f8fa",
+        "titleBar": "#ffffff",
+        "tabBar": "#f6f8fa",
+        "editor": "#ffffff",
+        "panel": "#f6f8fa",
+        "statusBar": "#ffffff",
+        "terminalBackground": "#ffffff",
+        "terminalForeground": "#586069",
+        "terminalCursor": "#005cc5"
+      }
+    },
+    {
+      "id": "catppuccin-mocha",
+      "name": "Catppuccin Mocha",
+      "appearance": "dark",
+      "accent": "#cba6f7",
+      "colors": {
+        "background": "#1e1e2e",
+        "activityBar": "#11111b",
+        "sidebar": "#181825",
+        "titleBar": "#11111b",
+        "tabBar": "#11111b",
+        "editor": "#1e1e2e",
+        "panel": "#1e1e2e",
+        "statusBar": "#11111b",
+        "terminalBackground": "#1e1e2e",
+        "terminalForeground": "#cdd6f4",
+        "terminalCursor": "#f5e0dc"
+      }
+    },
+    {
+      "id": "catppuccin-latte",
+      "name": "Catppuccin Latte",
+      "appearance": "light",
+      "accent": "#8839ef",
+      "colors": {
+        "background": "#eff1f5",
+        "activityBar": "#dce0e8",
+        "sidebar": "#e6e9ef",
+        "titleBar": "#dce0e8",
+        "tabBar": "#dce0e8",
+        "editor": "#eff1f5",
+        "panel": "#eff1f5",
+        "statusBar": "#dce0e8",
+        "terminalBackground": "#eff1f5",
+        "terminalForeground": "#4c4f69",
+        "terminalCursor": "#dc8a78"
+      }
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "appearance": "dark",
+      "accent": "#3d59a1",
+      "colors": {
+        "background": "#1a1b26",
+        "activityBar": "#16161e",
+        "sidebar": "#16161e",
+        "titleBar": "#16161e",
+        "tabBar": "#16161e",
+        "editor": "#1a1b26",
+        "panel": "#16161e",
+        "statusBar": "#16161e",
+        "terminalBackground": "#16161e",
+        "terminalForeground": "#a9b1d6",
+        "terminalCursor": "#c0caf5"
+      }
     }
   ],
   "commands": [],
@@ -71,6 +242,9 @@
   "permissions": [],
   "tags": [
     "themes",
-    "appearance"
+    "appearance",
+    "dark",
+    "light",
+    "vscode"
   ]
 }
